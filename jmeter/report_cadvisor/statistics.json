@@ -1,0 +1,34 @@
+{
+  "GET QuickPizza - /" : {
+    "transaction" : "GET QuickPizza - /",
+    "sampleCount" : 1500,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 2.771999999999996,
+    "medianResTime" : 2.0,
+    "minResTime" : 0.0,
+    "maxResTime" : 88.0,
+    "pct1ResTime" : 4.0,
+    "pct2ResTime" : 6.0,
+    "pct3ResTime" : 23.950000000000045,
+    "throughput" : 320.23911187019644,
+    "receivedKBytesPerSec" : 923.5020481959863,
+    "sentKBytesPerSec" : 37.215287414602905
+  },
+  "Total" : {
+    "transaction" : "Total",
+    "sampleCount" : 1500,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 2.771999999999996,
+    "medianResTime" : 2.0,
+    "minResTime" : 0.0,
+    "maxResTime" : 88.0,
+    "pct1ResTime" : 4.0,
+    "pct2ResTime" : 6.0,
+    "pct3ResTime" : 23.950000000000045,
+    "throughput" : 320.23911187019644,
+    "receivedKBytesPerSec" : 923.5020481959863,
+    "sentKBytesPerSec" : 37.215287414602905
+  }
+}

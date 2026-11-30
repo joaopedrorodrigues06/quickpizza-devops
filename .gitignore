@@ -1,0 +1,14 @@
+# Ignorar segredos e arquivos locais
+.env
+*.log
+
+# Arquivos de submissão local
+*.docx
+LINK REPOSITORIO GITHUB.pdf
+
+# Dados locais se montados
+data/
+
+# Relatórios brutos HTML do JMeter (manter estatísticas e plano)
+jmeter/report*/content/
+jmeter/report*/sbadmin2*/
