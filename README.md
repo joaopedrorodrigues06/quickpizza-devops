@@ -2,6 +2,11 @@
 
 Projeto prático da disciplina de **DevOps Tools** da **Universidade Vila Velha (UVV)**, ministrada pelo **Prof. Renato Sousa Botacim**.
 
+**Integrantes:**
+* João Pedro Rodrigues Vieira
+* Davi de Luca
+* Pedro Henrique Martins
+
 O projeto consiste em subir uma stack completa de observabilidade e monitoramento em contêineres Docker para a aplicação web **QuickPizza**, integrando coleta de métricas via **cAdvisor** e **Prometheus**, dashboards visuais no **Grafana**, monitoramento de disponibilidade no **Uptime Kuma** e envio de alertas automáticos para o **Discord**.
 
 ---
